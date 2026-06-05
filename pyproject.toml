@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "binance-fapi-ws"
+version = "0.1.0"
+description = "Robust async reader for the Binance USDS-M Futures market-data WebSocket, with auto-reconnect and the streams that actually deliver."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["websockets>=11"]
+keywords = ["binance", "futures", "websocket", "trading", "market-data", "asyncio", "crypto"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Framework :: AsyncIO",
+]
+
+[project.urls]
+Homepage = "https://github.com/Makeph/binance-fapi-ws"
+
+[tool.setuptools]
+packages = ["binance_fapi_ws"]
